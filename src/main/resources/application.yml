@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: transaction-service
+  config:
+    import: configserver:http://configserver:8989
+  # data:
+  #   mongodb:
+  #     host: localhost
+  #     port: 27017
+  #     database: transaction
+
+server:
+  port: 8083
+  error:
+    include-message: always
